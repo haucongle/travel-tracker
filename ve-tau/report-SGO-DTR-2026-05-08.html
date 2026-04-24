@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảng giá vé Sài Gòn → Diêu Trì</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #222; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 12px; }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; font-size: 13px; }
+  .filters .label { color: #666; margin-right: 4px; }
+  .tau-chip { border: 1px solid #666; padding: 4px 10px; border-radius: 4px; cursor: pointer; font: 13px/1 monospace; }
+  .tau-chip:not(.active) { background: #fff !important; color: #aaa; border-color: #ddd; text-decoration: line-through; }
+  .tau-ctrl { padding: 4px 10px; border: 1px solid #ccc; background: #fff; cursor: pointer; font-size: 12px; border-radius: 4px; }
+  table { border-collapse: collapse; font-size: 14px; }
+  th, td { border: 1px solid #999; padding: 6px 10px; text-align: left; }
+  th { background: #f2f2f2; }
+  td.cat { font-weight: 600; background: #fafafa; vertical-align: top; }
+  td.cat.cont { border-top: none; }
+  td.price { font-variant-numeric: tabular-nums; }
+  td.tau { font-family: monospace; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr:hover td { box-shadow: inset 0 0 0 9999px rgba(0,0,0,0.06); }
+</style>
+</head>
+<body>
+<h1>Bảng giá vé Sài Gòn → Diêu Trì</h1>
+<div class="meta">Ngày đi: 2026-05-08 · 6 tàu · Đơn vị: nghìn đồng</div>
+<div class="filters">
+  <span class="label">Lọc tàu:</span>
+  <button class="tau-chip active" data-mac="SE8" style="background:#fef3c7">SE8</button><button class="tau-chip active" data-mac="SE6" style="background:#dcfce7">SE6</button><button class="tau-chip active" data-mac="SE22" style="background:#dbeafe">SE22</button><button class="tau-chip active" data-mac="SE10" style="background:#fce7f3">SE10</button><button class="tau-chip active" data-mac="SE4" style="background:#e9d5ff">SE4</button><button class="tau-chip active" data-mac="SE2" style="background:#fed7aa">SE2</button>
+  <button class="tau-ctrl" data-action="all">Tất cả</button>
+  <button class="tau-ctrl" data-action="none">Bỏ hết</button>
+</div>
+<table>
+  <thead>
+    <tr>
+      <th>Loại chỗ</th>
+      <th>Giá</th>
+      <th>Tàu</th>
+      <th>Giờ chạy</th>
+      <th>Thời gian</th>
+      <th>Chỗ còn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-mac-tau="SE8" data-cat="Ghế phụ" style="background:#fef3c7"><td class="cat">Ghế phụ</td><td class="price">392</td><td class="tau">SE8</td><td>06:00 → 17:37</td><td>11h37m</td><td class="num">166</td></tr>
+    <tr data-mac-tau="SE10" data-cat="Ghế phụ" style="background:#fce7f3"><td class="cat cont"></td><td class="price">411</td><td class="tau">SE10</td><td>13:20 → 02:28</td><td>13h08m</td><td class="num">181</td></tr>
+    <tr data-mac-tau="SE4" data-cat="Ghế phụ" style="background:#e9d5ff"><td class="cat cont"></td><td class="price">480</td><td class="tau">SE4</td><td>19:25 → 06:46</td><td>11h21m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE10" data-cat="Ngồi mềm" style="background:#fce7f3"><td class="cat">Ngồi mềm</td><td class="price">515 → 535</td><td class="tau">SE10</td><td>13:20 → 02:28</td><td>13h08m</td><td class="num">181</td></tr>
+    <tr data-mac-tau="SE22" data-cat="Ngồi mềm" style="background:#dbeafe"><td class="cat cont"></td><td class="price">563</td><td class="tau">SE22</td><td>10:15 → 23:35</td><td>13h20m</td><td class="num">134</td></tr>
+    <tr data-mac-tau="SE8" data-cat="Ngồi mềm" style="background:#fef3c7"><td class="cat cont"></td><td class="price">565 → 585</td><td class="tau">SE8</td><td>06:00 → 17:37</td><td>11h37m</td><td class="num">166</td></tr>
+    <tr data-mac-tau="SE6" data-cat="Ngồi mềm" style="background:#dcfce7"><td class="cat cont"></td><td class="price">565 → 585</td><td class="tau">SE6</td><td>08:40 → 20:24</td><td>11h44m</td><td class="num">221</td></tr>
+    <tr data-mac-tau="SE4" data-cat="Ngồi mềm" style="background:#e9d5ff"><td class="cat cont"></td><td class="price">663 → 683</td><td class="tau">SE4</td><td>19:25 → 06:46</td><td>11h21m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE2" data-cat="Ngồi mềm" style="background:#fed7aa"><td class="cat cont"></td><td class="price">663 → 683</td><td class="tau">SE2</td><td>20:35 → 07:43</td><td>11h08m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE8" data-cat="Khoang có 6 giường" style="background:#fef3c7"><td class="cat">Khoang có 6 giường</td><td class="price">724 → 915</td><td class="tau">SE8</td><td>06:00 → 17:37</td><td>11h37m</td><td class="num">166</td></tr>
+    <tr data-mac-tau="SE6" data-cat="Khoang có 6 giường" style="background:#dcfce7"><td class="cat cont"></td><td class="price">724 → 915</td><td class="tau">SE6</td><td>08:40 → 20:24</td><td>11h44m</td><td class="num">221</td></tr>
+    <tr data-mac-tau="SE10" data-cat="Khoang có 6 giường" style="background:#fce7f3"><td class="cat cont"></td><td class="price">792 → 976</td><td class="tau">SE10</td><td>13:20 → 02:28</td><td>13h08m</td><td class="num">181</td></tr>
+    <tr data-mac-tau="SE4" data-cat="Khoang có 6 giường" style="background:#e9d5ff"><td class="cat cont"></td><td class="price">986 → 1,219</td><td class="tau">SE4</td><td>19:25 → 06:46</td><td>11h21m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE2" data-cat="Khoang có 6 giường" style="background:#fed7aa"><td class="cat cont"></td><td class="price">986 → 1,219</td><td class="tau">SE2</td><td>20:35 → 07:43</td><td>11h08m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE8" data-cat="Khoang có 4 giường" style="background:#fef3c7"><td class="cat">Khoang có 4 giường</td><td class="price">954 → 1,045</td><td class="tau">SE8</td><td>06:00 → 17:37</td><td>11h37m</td><td class="num">166</td></tr>
+    <tr data-mac-tau="SE6" data-cat="Khoang có 4 giường" style="background:#dcfce7"><td class="cat cont"></td><td class="price">954 → 1,045</td><td class="tau">SE6</td><td>08:40 → 20:24</td><td>11h44m</td><td class="num">221</td></tr>
+    <tr data-mac-tau="SE10" data-cat="Khoang có 4 giường" style="background:#fce7f3"><td class="cat cont"></td><td class="price">1,019 → 1,107</td><td class="tau">SE10</td><td>13:20 → 02:28</td><td>13h08m</td><td class="num">181</td></tr>
+    <tr data-mac-tau="SE22" data-cat="Khoang có 4 giường" style="background:#dbeafe"><td class="cat cont"></td><td class="price">1,024 → 1,184</td><td class="tau">SE22</td><td>10:15 → 23:35</td><td>13h20m</td><td class="num">134</td></tr>
+    <tr data-mac-tau="SE4" data-cat="Khoang có 4 giường" style="background:#e9d5ff"><td class="cat cont"></td><td class="price">1,247 → 1,370</td><td class="tau">SE4</td><td>19:25 → 06:46</td><td>11h21m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE2" data-cat="Khoang có 4 giường" style="background:#fed7aa"><td class="cat cont"></td><td class="price">1,247 → 1,370</td><td class="tau">SE2</td><td>20:35 → 07:43</td><td>11h08m</td><td class="num">209</td></tr>
+    <tr data-mac-tau="SE10" data-cat="Khoang có 2 giường" style="background:#fce7f3"><td class="cat">Khoang có 2 giường</td><td class="price">1,616</td><td class="tau">SE10</td><td>13:20 → 02:28</td><td>13h08m</td><td class="num">181</td></tr>
+    <tr data-mac-tau="SE22" data-cat="Khoang có 2 giường VIP" style="background:#dbeafe"><td class="cat">Khoang có 2 giường VIP</td><td class="price">2,309</td><td class="tau">SE22</td><td>10:15 → 23:35</td><td>13h20m</td><td class="num">134</td></tr>
+  </tbody>
+</table>
+<script>
+(() => {
+  const chips = document.querySelectorAll(".tau-chip");
+  const rows = document.querySelectorAll("tbody tr");
+
+  function apply() {
+    const active = new Set();
+    chips.forEach(c => { if (c.classList.contains("active")) active.add(c.dataset.mac); });
+
+    rows.forEach(r => {
+      r.style.display = active.has(r.dataset.macTau) ? "" : "none";
+    });
+
+    const seenCat = new Set();
+    rows.forEach(r => {
+      if (r.style.display === "none") return;
+      const cat = r.dataset.cat;
+      const cell = r.querySelector("td.cat");
+      if (!cell) return;
+      if (!seenCat.has(cat)) {
+        cell.textContent = cat;
+        cell.classList.remove("cont");
+        seenCat.add(cat);
+      } else {
+        cell.textContent = "";
+        cell.classList.add("cont");
+      }
+    });
+  }
+
+  chips.forEach(c => c.addEventListener("click", () => {
+    c.classList.toggle("active");
+    apply();
+  }));
+
+  document.querySelector('[data-action="all"]').addEventListener("click", () => {
+    chips.forEach(c => c.classList.add("active"));
+    apply();
+  });
+  document.querySelector('[data-action="none"]').addEventListener("click", () => {
+    chips.forEach(c => c.classList.remove("active"));
+    apply();
+  });
+})();
+</script>
+</body>
+</html>

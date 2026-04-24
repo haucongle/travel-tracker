@@ -1,0 +1,24 @@
+{
+  "name": "travel-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haucongle/travel-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/haucongle/travel-tracker/issues"
+  },
+  "homepage": "https://github.com/haucongle/travel-tracker#readme",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
